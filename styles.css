@@ -163,18 +163,6 @@ select {
   gap: 10px;
 }
 
-.brand-hook-icon {
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 204, 0, 0.08);
-  border: 1px solid rgba(255, 204, 0, 0.25);
-  border-radius: 10px;
-  padding: 4px;
-}
-
 .brand-wordmark {
   display: flex;
   flex-direction: column;
