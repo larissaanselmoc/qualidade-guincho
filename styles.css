@@ -389,7 +389,7 @@ select {
   margin-bottom: 20px;
 }
 
-.slanted-banner span {
+.slanted-banner h1 {
   display: inline-block;
   transform: skewX(10deg);
   font-family: var(--font-display);
