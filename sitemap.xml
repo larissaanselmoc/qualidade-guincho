@@ -3,5 +3,7 @@
     <url>
         <loc>https://www.qualidadeguincho.com.br/</loc>
         <lastmod>2026-12-11</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
     </url>
 </urlset>

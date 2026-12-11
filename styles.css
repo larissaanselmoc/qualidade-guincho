@@ -270,6 +270,10 @@ select {
   transform: translateY(-1px);
 }
 
+.btn-instagram svg {
+  color: #f09433;
+}
+
 .mobile-menu-toggle {
   display: none;
   flex-direction: column;
@@ -571,6 +575,27 @@ select {
   background: var(--blue-neon);
   border-color: var(--blue-glow);
   color: #ffffff;
+}
+
+.btn-instagram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 20px;
+  border: 1px solid rgba(220, 39, 67, 0.7);
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(240, 148, 51, 0.13), rgba(188, 24, 136, 0.18));
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-weight: 800;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn-instagram:hover {
+  transform: translateY(-2px);
+  border-color: #f09433;
+  background: linear-gradient(135deg, rgba(240, 148, 51, 0.24), rgba(188, 24, 136, 0.3));
 }
 
 /* Coluna visual direita */
@@ -1015,6 +1040,48 @@ select {
 }
 
 /* ==========================================================================
+   GALERIA DE ATENDIMENTOS
+   ========================================================================== */
+.gallery-section {
+  padding: 82px 0;
+  background: linear-gradient(180deg, #0d1018 0%, #0a0a0c 100%);
+  border-top: 1px solid rgba(51, 184, 255, 0.16);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gallery-slot {
+  overflow: hidden;
+  border: 1px solid var(--border-blue);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.gallery-slot-visual {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-slot figcaption {
+  padding: 14px 16px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* ==========================================================================
    ÁREA DE COBERTURA
    ========================================================================== */
 .coverage-section {
@@ -1392,6 +1459,7 @@ select {
   }
 
   .services-grid,
+  .gallery-grid,
   .steps-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1435,6 +1503,7 @@ select {
   .hero-checks,
   .form-row-two,
   .services-grid,
+  .gallery-grid,
   .steps-grid,
   .trust-grid,
   .hero-telemetry-card {
